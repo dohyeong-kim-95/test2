@@ -1,0 +1,524 @@
+{
+  "status": "ok",
+  "commit": "94a28de",
+  "pairs": [
+    {
+      "name": "fanPWMTable",
+      "axis": "configPage6.fanPWMBins",
+      "value": "configPage9.PWMFanDuty",
+      "length": 4,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "auxiliaries.cpp:392"
+      ],
+      "declared": [
+        "auxiliaries.cpp:57"
+      ]
+    },
+    {
+      "name": "flexBoostTable",
+      "axis": "configPage10.flexBoostBins",
+      "value": "configPage10.flexBoostAdj",
+      "length": 6,
+      "inputs": [
+        "currentStatus.ethanolPct"
+      ],
+      "lookups": [
+        "auxiliaries.cpp:712"
+      ],
+      "declared": [
+        "auxiliaries.cpp:76",
+        "corrections.cpp:73"
+      ]
+    },
+    {
+      "name": "taeTable",
+      "axis": "configPage4.taeBins",
+      "value": "configPage4.taeValues",
+      "length": 4,
+      "inputs": [
+        "currentStatus.tpsDOT"
+      ],
+      "lookups": [
+        "corrections.cpp:427"
+      ],
+      "declared": [
+        "corrections.cpp:58"
+      ]
+    },
+    {
+      "name": "maeTable",
+      "axis": "configPage4.maeBins",
+      "value": "configPage4.maeRates",
+      "length": 4,
+      "inputs": [
+        "currentStatus.mapDOT"
+      ],
+      "lookups": [
+        "corrections.cpp:361"
+      ],
+      "declared": [
+        "corrections.cpp:59"
+      ]
+    },
+    {
+      "name": "WUETable",
+      "axis": "configPage4.wueBins",
+      "value": "configPage2.wueValues",
+      "length": 10,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "corrections.cpp:178"
+      ],
+      "declared": [
+        "corrections.cpp:60"
+      ]
+    },
+    {
+      "name": "ASETable",
+      "axis": "configPage2.aseBins",
+      "value": "configPage2.asePct",
+      "length": 4,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "corrections.cpp:231",
+        "corrections.cpp:239"
+      ],
+      "declared": [
+        "corrections.cpp:61"
+      ]
+    },
+    {
+      "name": "ASECountTable",
+      "axis": "configPage2.aseBins",
+      "value": "configPage2.aseCount",
+      "length": 4,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "corrections.cpp:228"
+      ],
+      "declared": [
+        "corrections.cpp:62"
+      ]
+    },
+    {
+      "name": "crankingEnrichTable",
+      "axis": "configPage10.crankingEnrichBins",
+      "value": "configPage10.crankingEnrichValues",
+      "length": 4,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "corrections.cpp:193",
+        "corrections.cpp:201"
+      ],
+      "declared": [
+        "corrections.cpp:63"
+      ]
+    },
+    {
+      "name": "dwellVCorrectionTable",
+      "axis": "configPage6.voltageCorrectionBins",
+      "value": "configPage4.dwellCorrectionValues",
+      "length": 6,
+      "inputs": [
+        "currentStatus.battery10"
+      ],
+      "lookups": [
+        "corrections.cpp:1084"
+      ],
+      "declared": [
+        "corrections.cpp:64"
+      ]
+    },
+    {
+      "name": "injectorVCorrectionTable",
+      "axis": "configPage6.voltageCorrectionBins",
+      "value": "configPage6.injVoltageCorrectionValues",
+      "length": 6,
+      "inputs": [
+        "currentStatus.battery10"
+      ],
+      "lookups": [
+        "corrections.cpp:496"
+      ],
+      "declared": [
+        "corrections.cpp:65"
+      ]
+    },
+    {
+      "name": "IATDensityCorrectionTable",
+      "axis": "configPage6.airDenBins",
+      "value": "configPage6.airDenRates",
+      "length": 9,
+      "inputs": [
+        "currentStatus.IAT"
+      ],
+      "lookups": [
+        "corrections.cpp:506"
+      ],
+      "declared": [
+        "corrections.cpp:66"
+      ]
+    },
+    {
+      "name": "baroFuelTable",
+      "axis": "configPage4.baroFuelBins",
+      "value": "configPage4.baroFuelValues",
+      "length": 8,
+      "inputs": [
+        "currentStatus.baro"
+      ],
+      "lookups": [
+        "corrections.cpp:517"
+      ],
+      "declared": [
+        "corrections.cpp:67"
+      ]
+    },
+    {
+      "name": "IATRetardTable",
+      "axis": "configPage4.iatRetBins",
+      "value": "configPage4.iatRetValues",
+      "length": 6,
+      "inputs": [
+        "currentStatus.IAT"
+      ],
+      "lookups": [
+        "corrections.cpp:786"
+      ],
+      "declared": [
+        "corrections.cpp:68"
+      ]
+    },
+    {
+      "name": "idleAdvanceTable",
+      "axis": "configPage4.idleAdvBins",
+      "value": "configPage4.idleAdvValues",
+      "length": 6,
+      "inputs": [
+        "currentStatus.CLIdleTarget",
+        "currentStatus.RPM"
+      ],
+      "lookups": [
+        "corrections.cpp:824"
+      ],
+      "declared": [
+        "corrections.cpp:69"
+      ]
+    },
+    {
+      "name": "CLTAdvanceTable",
+      "axis": "configPage4.cltAdvBins",
+      "value": "configPage4.cltAdvValues",
+      "length": 6,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "corrections.cpp:796"
+      ],
+      "declared": [
+        "corrections.cpp:70"
+      ]
+    },
+    {
+      "name": "flexFuelTable",
+      "axis": "configPage10.flexFuelBins",
+      "value": "configPage10.flexFuelAdj",
+      "length": 6,
+      "inputs": [
+        "currentStatus.ethanolPct"
+      ],
+      "lookups": [
+        "corrections.cpp:592"
+      ],
+      "declared": [
+        "corrections.cpp:71"
+      ]
+    },
+    {
+      "name": "flexAdvTable",
+      "axis": "configPage10.flexAdvBins",
+      "value": "configPage10.flexAdvAdj",
+      "length": 6,
+      "inputs": [
+        "currentStatus.ethanolPct"
+      ],
+      "lookups": [
+        "corrections.cpp:764"
+      ],
+      "declared": [
+        "corrections.cpp:72"
+      ]
+    },
+    {
+      "name": "fuelTempTable",
+      "axis": "configPage10.fuelTempBins",
+      "value": "configPage10.fuelTempValues",
+      "length": 6,
+      "inputs": [
+        "currentStatus.fuelTemp"
+      ],
+      "lookups": [
+        "corrections.cpp:606"
+      ],
+      "declared": [
+        "corrections.cpp:74"
+      ]
+    },
+    {
+      "name": "wmiAdvTable",
+      "axis": "configPage10.wmiAdvBins",
+      "value": "configPage10.wmiAdvAdj",
+      "length": 6,
+      "inputs": [
+        "currentStatus.MAP"
+      ],
+      "lookups": [
+        "corrections.cpp:777"
+      ],
+      "declared": [
+        "corrections.cpp:75"
+      ]
+    },
+    {
+      "name": "oilPressureProtectTable",
+      "axis": "configPage10.oilPressureProtRPM",
+      "value": "configPage10.oilPressureProtMins",
+      "length": 4,
+      "inputs": [
+        "currentStatus.RPMdiv100"
+      ],
+      "lookups": [
+        "engineProtection.cpp:108"
+      ],
+      "declared": [
+        "engineProtection.cpp:8"
+      ]
+    },
+    {
+      "name": "coolantProtectTable",
+      "axis": "configPage9.coolantProtTemp",
+      "value": "configPage9.coolantProtRPM",
+      "length": 6,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "engineProtection.cpp:44"
+      ],
+      "declared": [
+        "engineProtection.cpp:9"
+      ]
+    },
+    {
+      "name": "iacPWMTable",
+      "axis": "configPage6.iacBins",
+      "value": "configPage6.iacOLPWMVal",
+      "length": 10,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "idle.cpp:424",
+        "idle.cpp:430",
+        "idle.cpp:523"
+      ],
+      "declared": [
+        "idle.cpp:43"
+      ]
+    },
+    {
+      "name": "iacStepTable",
+      "axis": "configPage6.iacBins",
+      "value": "configPage6.iacOLStepVal",
+      "length": 10,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "idle.cpp:586",
+        "idle.cpp:592",
+        "idle.cpp:646",
+        "idle.cpp:656"
+      ],
+      "declared": [
+        "idle.cpp:44"
+      ]
+    },
+    {
+      "name": "iacCrankStepsTable",
+      "axis": "configPage6.iacCrankBins",
+      "value": "configPage6.iacCrankSteps",
+      "length": 4,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "idle.cpp:572",
+        "idle.cpp:585",
+        "idle.cpp:622",
+        "idle.cpp:643",
+        "idle.cpp:767"
+      ],
+      "declared": [
+        "idle.cpp:46"
+      ]
+    },
+    {
+      "name": "iacCrankDutyTable",
+      "axis": "configPage6.iacCrankBins",
+      "value": "configPage6.iacCrankDuty",
+      "length": 4,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "idle.cpp:144",
+        "idle.cpp:405",
+        "idle.cpp:413",
+        "idle.cpp:423",
+        "idle.cpp:448",
+        "idle.cpp:458",
+        "idle.cpp:506",
+        "idle.cpp:516"
+      ],
+      "declared": [
+        "idle.cpp:47"
+      ]
+    },
+    {
+      "name": "PrimingPulseTable",
+      "axis": "configPage2.primeBins",
+      "value": "configPage2.primePulse",
+      "length": 4,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "scheduler.cpp:294"
+      ],
+      "declared": [
+        "scheduler.cpp:286"
+      ]
+    },
+    {
+      "name": "cltCalibrationTable",
+      "axis": "cltCalibration_bins",
+      "value": "cltCalibration_values",
+      "length": 32,
+      "inputs": [
+        "currentStatus.cltADC"
+      ],
+      "lookups": [
+        "sensors.cpp:594"
+      ],
+      "declared": [
+        "sensors.cpp:36"
+      ]
+    },
+    {
+      "name": "iatCalibrationTable",
+      "axis": "iatCalibration_bins",
+      "value": "iatCalibration_values",
+      "length": 32,
+      "inputs": [
+        "currentStatus.iatADC"
+      ],
+      "lookups": [
+        "sensors.cpp:600"
+      ],
+      "declared": [
+        "sensors.cpp:37"
+      ]
+    },
+    {
+      "name": "o2CalibrationTable",
+      "axis": "o2Calibration_bins",
+      "value": "o2Calibration_values",
+      "length": 32,
+      "inputs": [
+        "currentStatus.O2ADC",
+        "currentStatus.O2_2ADC"
+      ],
+      "lookups": [
+        "sensors.cpp:687",
+        "sensors.cpp:702"
+      ],
+      "declared": [
+        "sensors.cpp:38"
+      ]
+    },
+    {
+      "name": "injectorAngleTable",
+      "axis": "configPage2.injAngRPM",
+      "value": "configPage2.injAng",
+      "length": 4,
+      "inputs": [
+        "currentStatus.RPMdiv100"
+      ],
+      "lookups": [
+        "speeduino.ino:510"
+      ],
+      "declared": [
+        "speeduino.ino:64"
+      ]
+    },
+    {
+      "name": "rotarySplitTable",
+      "axis": "configPage10.rotarySplitBins",
+      "value": "configPage10.rotarySplitValues",
+      "length": 8,
+      "inputs": [
+        "currentStatus.ignLoad"
+      ],
+      "lookups": [
+        "speeduino.ino:1355"
+      ],
+      "declared": [
+        "speeduino.ino:65"
+      ]
+    },
+    {
+      "name": "rollingCutTable",
+      "axis": "configPage15.rollingProtRPMDelta",
+      "value": "configPage15.rollingProtCutPercent",
+      "length": 4,
+      "inputs": [
+        "currentStatus.RPM"
+      ],
+      "lookups": [
+        "speeduino.ino:844"
+      ],
+      "declared": [
+        "speeduino.ino:66"
+      ]
+    },
+    {
+      "name": "idleTargetTable",
+      "axis": "configPage6.iacBins",
+      "value": "configPage6.iacCLValues",
+      "length": 10,
+      "inputs": [
+        "currentStatus.coolant"
+      ],
+      "lookups": [
+        "speeduino.ino:316"
+      ],
+      "declared": [
+        "speeduino.ino:67"
+      ]
+    }
+  ],
+  "needs_check": []
+}
