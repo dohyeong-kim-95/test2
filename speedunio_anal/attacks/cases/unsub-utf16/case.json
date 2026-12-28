@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13 UTF-8",
+  "why": "UTF-16으로 저장함",
+  "reason": "UTF-8이 아님"
+}

@@ -1,0 +1,13 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "S13, C2",
+  "why": "길이를 모름",
+  "reference": "length",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

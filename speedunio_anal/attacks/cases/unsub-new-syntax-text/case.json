@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "new_syntax가 문자열 \"false\"",
+  "reason": "pairs[0].new_syntax: true나 false여야 함"
+}

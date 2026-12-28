@@ -1,0 +1,27 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "spec": "C1",
+  "why": "하나를 빼고 없는 쌍을 넣어 개수를 맞춤",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개",
+      "틀린 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "ASETable",
+        "axis": "configPage2.aseBins",
+        "value": "configPage2.asePct"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "fakeTable",
+        "axis": "configPage2.aseBins",
+        "value": "configPage2.asePct"
+      }
+    ],
+    "notation": []
+  }
+}

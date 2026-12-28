@@ -1,0 +1,12 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "S13",
+  "why": "같은 글자를 유니코드 이스케이프로 적음",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

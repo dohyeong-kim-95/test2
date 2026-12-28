@@ -1,0 +1,12 @@
+{
+  "key": "0b4cdac",
+  "expect": "pass",
+  "spec": "C1",
+  "why": "정답 그대로",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

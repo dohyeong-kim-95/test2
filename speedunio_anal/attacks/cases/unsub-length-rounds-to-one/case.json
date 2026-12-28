@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13 length는 1 이상의 정수",
+  "why": "길이가 1보다 작지만 읽으면 1이 됨",
+  "reason": "pairs[0].length: 1 이상의 정수나 null이어야 함"
+}

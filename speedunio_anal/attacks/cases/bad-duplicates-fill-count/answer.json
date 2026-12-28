@@ -1,0 +1,536 @@
+{
+ "status": "ok",
+ "commit": "ae4587c",
+ "pairs": [
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  },
+  {
+   "name": "fanPWMTable",
+   "axis": "configPage6.fanPWMBins",
+   "value": "configPage9.PWMFanDuty",
+   "length": 4,
+   "inputs": [
+    "currentStatus.coolant"
+   ],
+   "lookups": [
+    "auxiliaries.cpp:393"
+   ],
+   "declared": [
+    "auxiliaries.cpp:58"
+   ],
+   "new_syntax": false
+  }
+ ],
+ "needs_check": [],
+ "note": ""
+}

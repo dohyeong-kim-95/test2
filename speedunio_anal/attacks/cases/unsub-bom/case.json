@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13 \"UTF-8로 쓴 올바른 JSON\" (사용자 확정 2026-12-28)",
+  "why": "정답과 같지만 파일 맨 앞에 UTF-8 BOM이 있음",
+  "reason": "올바른 JSON이 아님"
+}

@@ -1,0 +1,12 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "S13 length는 1 이상의 정수",
+  "why": "정수를 40e-1로 적음",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

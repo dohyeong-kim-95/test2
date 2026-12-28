@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "\"확인 필요\"에 이유가 없음",
+  "reason": "needs_check[0].reason: 빈칸이 아닌 문자열이어야 함"
+}

@@ -1,0 +1,13 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "C1",
+  "why": "커밋 번호는 비교 대상이 아님. 참고로 알림",
+  "reference": "commit",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

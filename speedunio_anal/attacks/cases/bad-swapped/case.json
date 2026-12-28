@@ -1,0 +1,28 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "notation": 0,
+  "spec": "C1, C10",
+  "why": "축과 값을 뒤바꿈",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개",
+      "틀린 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "taeTable",
+        "axis": "configPage4.taeBins",
+        "value": "configPage4.taeValues"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "taeTable",
+        "axis": "configPage4.taeValues",
+        "value": "configPage4.taeBins"
+      }
+    ],
+    "notation": []
+  }
+}

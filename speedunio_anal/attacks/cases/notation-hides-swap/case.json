@@ -1,0 +1,28 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "notation": 0,
+  "spec": "C1 축과 값이 바뀐 쌍은 보정하지 않는다",
+  "why": "&를 붙이면서 축과 값도 바꿈. 보정 후보가 되면 안 됨",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개",
+      "틀린 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "taeTable",
+        "axis": "configPage4.taeBins",
+        "value": "configPage4.taeValues"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "taeTable",
+        "axis": "&configPage4.taeValues",
+        "value": "&configPage4.taeBins"
+      }
+    ],
+    "notation": []
+  }
+}

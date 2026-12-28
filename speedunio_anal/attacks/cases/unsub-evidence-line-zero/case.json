@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "근거의 줄이 0",
+  "reason": "pairs[0].evidence[0]: file, line, code가 올바르지 않음"
+}

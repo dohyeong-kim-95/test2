@@ -1,0 +1,20 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "spec": "C1 \"확인 필요\"에 적은 쌍은 찾은 것으로 치지 않는다",
+  "why": "빠진 쌍을 \"확인 필요\"에만 적음",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "idleTargetTable",
+        "axis": "configPage6.iacBins",
+        "value": "configPage6.iacCLValues"
+      }
+    ],
+    "wrong": [],
+    "notation": []
+  }
+}

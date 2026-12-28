@@ -1,0 +1,13 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "S13, C2",
+  "why": "참고 목록이 모두 비어 있음",
+  "reference": "조회 코드 없음",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

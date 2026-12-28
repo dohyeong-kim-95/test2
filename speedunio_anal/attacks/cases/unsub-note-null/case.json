@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "note가 null",
+  "reason": "note: 문자열이어야 함"
+}

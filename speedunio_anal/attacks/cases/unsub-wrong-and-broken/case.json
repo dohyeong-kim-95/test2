@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "6번 플래그 0이면 채점하지 않는다",
+  "why": "틀린 답이면서 형식도 틀림",
+  "reason": "status: \"ok\"나 \"failed\"여야 함"
+}

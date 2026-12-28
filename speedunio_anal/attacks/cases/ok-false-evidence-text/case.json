@@ -1,0 +1,12 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "S12, C1",
+  "why": "근거가 엉터리여도 정답지와 같으면 합격",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

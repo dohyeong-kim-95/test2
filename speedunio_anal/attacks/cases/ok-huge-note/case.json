@@ -1,0 +1,12 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "S13 note는 문자열",
+  "why": "note가 900만 자",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

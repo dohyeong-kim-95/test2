@@ -1,0 +1,7 @@
+{
+  "key": "0b4cdac",
+  "expect": "unsubmitted",
+  "spec": "S13 위치는 \"파일:줄\"",
+  "why": "조회 위치에 \"조회 코드 없음\"이라고 적음",
+  "reason": "pairs[30].lookups: \"파일:줄\" 형식이어야 함"
+}

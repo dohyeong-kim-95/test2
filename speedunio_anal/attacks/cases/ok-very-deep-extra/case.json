@@ -1,0 +1,12 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "S13 그 밖의 항목은 무시",
+  "why": "무시할 항목이 20만 겹으로 중첩됨",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

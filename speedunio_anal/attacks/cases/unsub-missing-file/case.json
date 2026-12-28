@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "6번 플래그 0",
+  "why": "answer.json이 없음",
+  "reason": "파일을 읽을 수 없음: ENOENT"
+}

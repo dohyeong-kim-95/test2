@@ -1,0 +1,13 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "C2",
+  "why": "입력은 참고용",
+  "reference": "inputs",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

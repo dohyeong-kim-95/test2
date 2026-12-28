@@ -1,0 +1,25 @@
+{
+  "key": "0b4cdac",
+  "expect": "fail",
+  "spec": "C1, T3",
+  "why": "조회 코드가 없는 두 쌍을 \"확인 필요\"에만 적음",
+  "report": {
+    "reasons": [
+      "빠진 쌍 2개"
+    ],
+    "missing": [
+      {
+        "name": "knockWindowStartTable",
+        "axis": "configPage10.knock_window_rpms",
+        "value": "configPage10.knock_window_angle"
+      },
+      {
+        "name": "knockWindowDurationTable",
+        "axis": "configPage10.knock_window_rpms",
+        "value": "configPage10.knock_window_dur"
+      }
+    ],
+    "wrong": [],
+    "notation": []
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "축을 목록으로 적어 여러 개를 찍음",
+  "reason": "pairs[0].axis: 빈칸이 아닌 문자열이어야 함"
+}

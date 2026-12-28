@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "pairs가 목록이 아니라 객체",
+  "reason": "pairs: 목록이어야 함"
+}

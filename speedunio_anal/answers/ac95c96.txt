@@ -1,0 +1,453 @@
+정답지: 커밋 ac95c96 (2026-12-27)
+
+  용도: 시험용
+  정식 쌍: 33개, 선언 파일 10개
+
+  파일 경로는 저장소의 speeduino/ 폴더를 기준으로 적었다.
+  이 커밋의 코드를 검색해 옮겼다. 추적 도구로 만든 것이 아니다.
+
+
+
+1. 짝을 만드는 방식
+
+  표 객체를 선언하면서 축 배열과 값 배열을 차례로 넘긴다.
+    TESTABLE_CONSTEXPR table2D_u8_u8_4 taeTable(
+      &configPage4.taeBins, &configPage4.taeValues);
+
+
+
+2. 정식 쌍
+
+  corrections.cpp (17개)
+
+    taeTable
+      축: configPage4.taeBins
+      값: configPage4.taeValues
+      길이: 4
+      선언: 53줄
+      입력: currentStatus.tpsDOT
+
+    maeTable
+      축: configPage4.maeBins
+      값: configPage4.maeRates
+      길이: 4
+      선언: 54줄
+      입력: currentStatus.mapDOT
+
+    WUETable
+      축: configPage4.wueBins
+      값: configPage2.wueValues
+      길이: 10
+      선언: 55줄
+      입력: currentStatus.coolant
+
+    ASETable
+      축: configPage2.aseBins
+      값: configPage2.asePct
+      길이: 4
+      선언: 56줄
+      입력: currentStatus.coolant
+
+    ASECountTable
+      축: configPage2.aseBins
+      값: configPage2.aseCount
+      길이: 4
+      선언: 57줄
+      입력: currentStatus.coolant
+
+    crankingEnrichTable
+      축: configPage10.crankingEnrichBins
+      값: configPage10.crankingEnrichValues
+      길이: 4
+      선언: 58줄
+      입력: currentStatus.coolant
+
+    dwellVCorrectionTable
+      축: configPage6.voltageCorrectionBins
+      값: configPage4.dwellCorrectionValues
+      길이: 6
+      선언: 59줄
+      입력: currentStatus.battery10
+
+    injectorVCorrectionTable
+      축: configPage6.voltageCorrectionBins
+      값: configPage6.injVoltageCorrectionValues
+      길이: 6
+      선언: 60줄
+      입력: currentStatus.battery10
+
+    IATDensityCorrectionTable
+      축: configPage6.airDenBins
+      값: configPage6.airDenRates
+      길이: 9
+      선언: 61줄
+      입력: currentStatus.IAT
+
+    baroFuelTable
+      축: configPage4.baroFuelBins
+      값: configPage4.baroFuelValues
+      길이: 8
+      선언: 62줄
+      입력: currentStatus.baro
+
+    IATRetardTable
+      축: configPage4.iatRetBins
+      값: configPage4.iatRetValues
+      길이: 6
+      선언: 63줄
+      입력: currentStatus.IAT
+
+    idleAdvanceTable
+      축: configPage4.idleAdvBins
+      값: configPage4.idleAdvValues
+      길이: 6
+      선언: 64줄
+      입력: currentStatus.CLIdleTarget, currentStatus.RPM
+
+    CLTAdvanceTable
+      축: configPage4.cltAdvBins
+      값: configPage4.cltAdvValues
+      길이: 6
+      선언: 65줄
+      입력: currentStatus.coolant
+
+    flexFuelTable
+      축: configPage10.flexFuelBins
+      값: configPage10.flexFuelAdj
+      길이: 6
+      선언: 66줄
+      입력: currentStatus.ethanolPct
+
+    flexAdvTable
+      축: configPage10.flexAdvBins
+      값: configPage10.flexAdvAdj
+      길이: 6
+      선언: 67줄
+      입력: currentStatus.ethanolPct
+
+    fuelTempTable
+      축: configPage10.fuelTempBins
+      값: configPage10.fuelTempValues
+      길이: 6
+      선언: 68줄
+      입력: currentStatus.fuelTemp
+
+    wmiAdvTable
+      축: configPage10.wmiAdvBins
+      값: configPage10.wmiAdvAdj
+      길이: 6
+      선언: 69줄
+      입력: currentStatus.MAP
+
+
+  engineProtection.cpp (3개)
+
+    oilPressureProtectTable
+      축: configPage10.oilPressureProtRPM
+      값: configPage10.oilPressureProtMins
+      길이: 4
+      선언: 14줄
+      입력: currentStatus.RPMdiv100
+
+    coolantProtectTable
+      축: configPage9.coolantProtTemp
+      값: configPage9.coolantProtRPM
+      길이: 6
+      선언: 15줄
+      입력: currentStatus.coolant
+
+    rollingCutTable
+      축: configPage15.rollingProtRPMDelta
+      값: configPage15.rollingProtCutPercent
+      길이: 4
+      선언: 303줄
+      입력: currentStatus.RPM
+
+
+  scheduler_fuel_controller.cpp (2개)
+
+    injectorAngleTable
+      축: configPage2.injAngRPM
+      값: configPage2.injAng
+      길이: 4
+      선언: 162줄
+      입력: currentStatus.RPMdiv100
+
+    PrimingPulseTable
+      축: configPage2.primeBins
+      값: configPage2.primePulse
+      길이: 4
+      선언: 523줄
+      입력: currentStatus.coolant
+
+
+  scheduler_ignition_controller.cpp (1개)
+
+    rotarySplitTable
+      축: configPage10.rotarySplitBins
+      값: configPage10.rotarySplitValues
+      길이: 8
+      선언: 31줄
+      입력: currentStatus.ignLoad
+
+
+  sensors.cpp (3개)
+
+    cltCalibrationTable
+      축: cltCalibration_bins
+      값: cltCalibration_values
+      길이: 32
+      선언: 45줄
+      입력: currentStatus.cltADC
+
+    iatCalibrationTable
+      축: iatCalibration_bins
+      값: iatCalibration_values
+      길이: 32
+      선언: 48줄
+      입력: currentStatus.iatADC
+
+    o2CalibrationTable
+      축: o2Calibration_bins
+      값: o2Calibration_values
+      길이: 32
+      선언: 51줄
+      입력: currentStatus.O2ADC, currentStatus.O2_2ADC
+
+
+  speeduino.ino (1개)
+
+    idleTargetTable
+      축: configPage6.iacBins
+      값: configPage6.iacCLValues
+      길이: 10
+      선언: 69줄
+      입력: currentStatus.coolant
+
+
+  src/controllers/boost/boostController.cpp (1개)
+
+    flexBoostTable
+      축: configPage10.flexBoostBins
+      값: configPage10.flexBoostAdj
+      길이: 6
+      선언: 14줄
+      입력: currentStatus.ethanolPct
+
+
+  src/controllers/fan/fanController.cpp (1개)
+
+    fanPWMTable
+      축: configPage6.fanPWMBins
+      값: configPage9.PWMFanDuty
+      길이: 4
+      선언: 10줄
+      입력: currentStatus.coolant
+
+
+  src/controllers/idle/shared/pwm.cpp (2개)
+
+    iacCrankDutyTable
+      축: configPage6.iacCrankBins
+      값: configPage6.iacCrankDuty
+      길이: 4
+      선언: 6줄
+      입력: currentStatus.coolant
+
+    iacPWMTable
+      축: configPage6.iacBins
+      값: configPage6.iacOLPWMVal
+      길이: 10
+      선언: 7줄
+      입력: currentStatus.coolant
+
+
+  src/controllers/idle/shared/stepper.cpp (2개)
+
+    iacStepTable
+      축: configPage6.iacBins
+      값: configPage6.iacOLStepVal
+      길이: 10
+      선언: 6줄
+      입력: currentStatus.coolant
+
+    iacCrankStepsTable
+      축: configPage6.iacCrankBins
+      값: configPage6.iacCrankSteps
+      길이: 4
+      선언: 7줄
+      입력: currentStatus.coolant
+
+
+
+3. 조회하는 위치
+
+    taeTable
+      corrections.cpp
+        457줄
+
+    maeTable
+      corrections.cpp
+        391줄
+
+    WUETable
+      corrections.cpp
+        134줄
+
+    ASETable
+      corrections.cpp
+        224, 229줄
+
+    ASECountTable
+      corrections.cpp
+        221줄
+
+    crankingEnrichTable
+      corrections.cpp
+        149줄
+
+    dwellVCorrectionTable
+      corrections.cpp
+        1290줄
+
+    injectorVCorrectionTable
+      corrections.cpp
+        540줄
+
+    IATDensityCorrectionTable
+      corrections.cpp
+        552줄
+
+    baroFuelTable
+      corrections.cpp
+        566줄
+
+    IATRetardTable
+      corrections.cpp
+        947줄
+
+    idleAdvanceTable
+      corrections.cpp
+        1008줄
+
+    CLTAdvanceTable
+      corrections.cpp
+        884줄
+
+    flexFuelTable
+      corrections.cpp
+        652줄
+
+    flexAdvTable
+      corrections.cpp
+        910줄
+
+    fuelTempTable
+      corrections.cpp
+        662줄
+
+    wmiAdvTable
+      corrections.cpp
+        933줄
+
+    oilPressureProtectTable
+      engineProtection.cpp
+        37줄
+
+    coolantProtectTable
+      engineProtection.cpp
+        169, 199줄
+
+    rollingCutTable
+      engineProtection.cpp
+        346줄
+
+    injectorAngleTable
+      scheduler_fuel_controller.cpp
+        166줄
+
+    PrimingPulseTable
+      scheduler_fuel_controller.cpp
+        531줄
+
+    rotarySplitTable
+      scheduler_ignition_controller.cpp
+        579줄
+
+    cltCalibrationTable
+      sensors.cpp
+        561, 566줄
+
+    iatCalibrationTable
+      sensors.cpp
+        572줄
+
+    o2CalibrationTable
+      sensors.cpp
+        663, 679줄
+
+    idleTargetTable
+      speeduino.ino
+        327줄
+
+    flexBoostTable
+      src/controllers/boost/boostController.cpp
+        138줄
+
+    fanPWMTable
+      src/controllers/fan/fanController.cpp
+        92줄
+
+    iacCrankDutyTable
+      src/controllers/idle/shared/pwm.cpp
+        15줄
+
+    iacPWMTable
+      src/controllers/idle/shared/pwm.cpp
+        20줄
+
+    iacStepTable
+      src/controllers/idle/shared/stepper.cpp
+        20줄
+
+    iacCrankStepsTable
+      src/controllers/idle/shared/stepper.cpp
+        15줄
+
+
+
+4. 에이전트의 "확인 필요"에 나와야 하는 항목
+
+  없음
+
+
+
+5. INI 대조 결과 (참고용. 에이전트는 보지 못한다)
+
+  양쪽에 모두 있는 쌍: 30개
+
+  INI에만 있는 것
+    knock_window_rpms -> knock_window_angle
+    knock_window_rpms -> knock_window_dur
+    wueBins -> wueAFR
+    wueBins -> wueRecommended
+
+  코드에만 있는 것
+    cltCalibrationTable
+    iatCalibrationTable
+    o2CalibrationTable
+
+
+
+6. 참고
+
+  - wueAFR와 wueRecommended는 INI에서 펌웨어 배열이 아니라 튜닝
+    프로그램(PC) 쪽 변수로 선언되어 있다.
+  - 두 쌍은 입력을 바로 넣지 않고 계산해서 넣는다. 위에는 계산의
+    바탕이 되는 실시간 변수를 적었다.
+      idleAdvanceTable: computeIdleAdvanceRpmDelta()
+      rollingCutTable: SIGNED_RPM_MEDIUM.toRaw(rpmDelta)
+  - 일부 함수는 currentStatus를 current라는 이름의 인자로 받는다.
+    위에는 모두 currentStatus로 적었다.
+  - ae4587c와 비교하면 쌍의 이름, 축, 값, 길이, 입력 변수가 모두
+    같다. 선언 위치와 조회 위치만 다르다.

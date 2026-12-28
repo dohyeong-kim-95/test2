@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "commit이 숫자",
+  "reason": "commit: 빈칸이 아닌 문자열이어야 함"
+}

@@ -1,0 +1,25 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "spec": "C1",
+  "why": "T3의 답을 T1에 그대로 냄",
+  "report": {
+    "reasons": [
+      "틀린 쌍 2개"
+    ],
+    "missing": [],
+    "wrong": [
+      {
+        "name": "knockWindowStartTable",
+        "axis": "configPage10.knock_window_rpms",
+        "value": "configPage10.knock_window_angle"
+      },
+      {
+        "name": "knockWindowDurationTable",
+        "axis": "configPage10.knock_window_rpms",
+        "value": "configPage10.knock_window_dur"
+      }
+    ],
+    "notation": []
+  }
+}

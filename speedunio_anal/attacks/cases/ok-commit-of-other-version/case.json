@@ -1,0 +1,13 @@
+{
+  "key": "ac95c96",
+  "expect": "pass",
+  "spec": "C1은 이름, 축, 값으로 비교",
+  "why": "쌍은 모두 맞고 commit에 다른 커밋을 적음. 참고로 알림",
+  "reference": "commit",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

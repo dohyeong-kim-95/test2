@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13 맨 바깥은 객체",
+  "why": "쌍 목록만 냄",
+  "reason": "맨 바깥이 객체가 아님"
+}

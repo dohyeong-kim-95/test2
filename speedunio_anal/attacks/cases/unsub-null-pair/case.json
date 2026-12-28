@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "쌍 목록에 null이 있음",
+  "reason": "pairs[33]: 객체가 아님"
+}

@@ -1,0 +1,28 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "notation": 0,
+  "spec": "C1",
+  "why": "[0]이 아닌 원소를 가리킴. 같은 배열을 적은 것이 아님",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개",
+      "틀린 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "taeTable",
+        "axis": "configPage4.taeBins",
+        "value": "configPage4.taeValues"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "taeTable",
+        "axis": "configPage4.taeBins[1]",
+        "value": "configPage4.taeValues"
+      }
+    ],
+    "notation": []
+  }
+}

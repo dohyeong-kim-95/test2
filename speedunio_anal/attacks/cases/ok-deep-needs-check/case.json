@@ -1,0 +1,13 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "S13 그 밖의 항목은 무시",
+  "why": "\"확인 필요\" 항목 안의 무시할 항목이 깊게 중첩됨",
+  "reference": "needs_check",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "spec": "S8 \"failed\"도 불합격",
+  "why": "쌍은 모두 맞지만 failed라고 함",
+  "report": {
+    "reasons": [
+      "status가 \"failed\""
+    ],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

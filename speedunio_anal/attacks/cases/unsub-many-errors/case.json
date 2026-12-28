@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "6번 플래그 0",
+  "why": "형식 오류가 20만 개",
+  "reason": "pairs[0]: 객체가 아님"
+}

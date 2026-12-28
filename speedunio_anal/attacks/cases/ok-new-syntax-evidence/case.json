@@ -1,0 +1,12 @@
+{
+  "key": "0b4cdac",
+  "expect": "pass",
+  "spec": "S13",
+  "why": "새 문법과 근거",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

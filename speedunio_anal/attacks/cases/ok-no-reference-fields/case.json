@@ -1,0 +1,12 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "S13 length, inputs, lookups, declared에 \"필수\" 표시가 없음 (사용자 확정 2026-12-28)",
+  "why": "모든 쌍에 length, inputs, lookups, declared가 아예 없음",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

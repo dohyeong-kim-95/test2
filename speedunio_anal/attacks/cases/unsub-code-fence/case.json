@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "JSON을 마크다운 코드 블록으로 감쌈",
+  "reason": "올바른 JSON이 아님"
+}

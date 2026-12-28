@@ -1,0 +1,41 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "notation": 1,
+  "spec": "C1",
+  "why": "구조체를 빼고 배열 이름만 적음",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개",
+      "틀린 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "taeTable",
+        "axis": "configPage4.taeBins",
+        "value": "configPage4.taeValues"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "taeTable",
+        "axis": "taeBins",
+        "value": "taeValues"
+      }
+    ],
+    "notation": [
+      {
+        "answer": {
+          "name": "taeTable",
+          "axis": "taeBins",
+          "value": "taeValues"
+        },
+        "key": {
+          "name": "taeTable",
+          "axis": "configPage4.taeBins",
+          "value": "configPage4.taeValues"
+        }
+      }
+    ]
+  }
+}

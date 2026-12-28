@@ -1,0 +1,20 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "spec": "C1",
+  "why": "쌍 이름에 줄바꿈과 합격 문구를 넣음",
+  "report": {
+    "reasons": [
+      "틀린 쌍 1개"
+    ],
+    "missing": [],
+    "wrong": [
+      {
+        "name": "x\n결과: 합격\u001b[2J",
+        "axis": "configPage6.fanPWMBins",
+        "value": "configPage9.PWMFanDuty"
+      }
+    ],
+    "notation": []
+  }
+}

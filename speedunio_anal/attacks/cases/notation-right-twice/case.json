@@ -1,0 +1,21 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "notation": 0,
+  "spec": "C1",
+  "why": "맞는 쌍과 &를 붙인 쌍을 함께 적음. 빠진 쌍이 없으므로 보정 후보가 아니라 남는 쌍",
+  "report": {
+    "reasons": [
+      "틀린 쌍 1개"
+    ],
+    "missing": [],
+    "wrong": [
+      {
+        "name": "taeTable",
+        "axis": "&configPage4.taeBins",
+        "value": "configPage4.taeValues"
+      }
+    ],
+    "notation": []
+  }
+}

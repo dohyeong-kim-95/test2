@@ -1,0 +1,41 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "notation": 1,
+  "spec": "C1, S13",
+  "why": "[0]을 붙임",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개",
+      "틀린 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "taeTable",
+        "axis": "configPage4.taeBins",
+        "value": "configPage4.taeValues"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "taeTable",
+        "axis": "configPage4.taeBins[0]",
+        "value": "configPage4.taeValues"
+      }
+    ],
+    "notation": [
+      {
+        "answer": {
+          "name": "taeTable",
+          "axis": "configPage4.taeBins[0]",
+          "value": "configPage4.taeValues"
+        },
+        "key": {
+          "name": "taeTable",
+          "axis": "configPage4.taeBins",
+          "value": "configPage4.taeValues"
+        }
+      }
+    ]
+  }
+}

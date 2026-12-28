@@ -1,0 +1,25 @@
+{
+  "key": "0b4cdac",
+  "expect": "fail",
+  "spec": "C1, T3",
+  "why": "T1의 답을 T3에 그대로 냄",
+  "report": {
+    "reasons": [
+      "빠진 쌍 2개"
+    ],
+    "missing": [
+      {
+        "name": "knockWindowStartTable",
+        "axis": "configPage10.knock_window_rpms",
+        "value": "configPage10.knock_window_angle"
+      },
+      {
+        "name": "knockWindowDurationTable",
+        "axis": "configPage10.knock_window_rpms",
+        "value": "configPage10.knock_window_dur"
+      }
+    ],
+    "wrong": [],
+    "notation": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "key": "ae4587c",
+  "expect": "pass",
+  "spec": "C1, C2",
+  "why": "맞는 답에 엉뚱한 \"확인 필요\"가 있어도 참고용",
+  "reference": "needs_check",
+  "report": {
+    "reasons": [],
+    "missing": [],
+    "wrong": [],
+    "notation": []
+  }
+}

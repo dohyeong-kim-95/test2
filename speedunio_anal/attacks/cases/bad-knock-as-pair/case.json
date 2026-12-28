@@ -1,0 +1,20 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "spec": "C1",
+  "why": "이 커밋에는 묶는 코드가 없는 쌍을 정식 쌍으로 적음",
+  "report": {
+    "reasons": [
+      "틀린 쌍 1개"
+    ],
+    "missing": [],
+    "wrong": [
+      {
+        "name": "knockWindowStartTable",
+        "axis": "configPage10.knock_window_rpms",
+        "value": "configPage10.knock_window_angle"
+      }
+    ],
+    "notation": []
+  }
+}

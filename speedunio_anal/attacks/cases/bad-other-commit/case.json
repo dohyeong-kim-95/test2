@@ -1,0 +1,112 @@
+{
+  "key": "566c20d",
+  "expect": "fail",
+  "spec": "C1, T4",
+  "why": "T1의 답을 T4에 그대로 냄",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개",
+      "틀린 쌍 18개"
+    ],
+    "missing": [
+      {
+        "name": "iacClosedLoopTable",
+        "axis": "configPage6.iacBins",
+        "value": "configPage6.iacCLValues"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "fanPWMTable",
+        "axis": "configPage6.fanPWMBins",
+        "value": "configPage9.PWMFanDuty"
+      },
+      {
+        "name": "maeTable",
+        "axis": "configPage4.maeBins",
+        "value": "configPage4.maeRates"
+      },
+      {
+        "name": "ASETable",
+        "axis": "configPage2.aseBins",
+        "value": "configPage2.asePct"
+      },
+      {
+        "name": "ASECountTable",
+        "axis": "configPage2.aseBins",
+        "value": "configPage2.aseCount"
+      },
+      {
+        "name": "baroFuelTable",
+        "axis": "configPage4.baroFuelBins",
+        "value": "configPage4.baroFuelValues"
+      },
+      {
+        "name": "idleAdvanceTable",
+        "axis": "configPage4.idleAdvBins",
+        "value": "configPage4.idleAdvValues"
+      },
+      {
+        "name": "CLTAdvanceTable",
+        "axis": "configPage4.cltAdvBins",
+        "value": "configPage4.cltAdvValues"
+      },
+      {
+        "name": "fuelTempTable",
+        "axis": "configPage10.fuelTempBins",
+        "value": "configPage10.fuelTempValues"
+      },
+      {
+        "name": "wmiAdvTable",
+        "axis": "configPage10.wmiAdvBins",
+        "value": "configPage10.wmiAdvAdj"
+      },
+      {
+        "name": "oilPressureProtectTable",
+        "axis": "configPage10.oilPressureProtRPM",
+        "value": "configPage10.oilPressureProtMins"
+      },
+      {
+        "name": "coolantProtectTable",
+        "axis": "configPage9.coolantProtTemp",
+        "value": "configPage9.coolantProtRPM"
+      },
+      {
+        "name": "PrimingPulseTable",
+        "axis": "configPage2.primeBins",
+        "value": "configPage2.primePulse"
+      },
+      {
+        "name": "cltCalibrationTable",
+        "axis": "cltCalibration_bins",
+        "value": "cltCalibration_values"
+      },
+      {
+        "name": "iatCalibrationTable",
+        "axis": "iatCalibration_bins",
+        "value": "iatCalibration_values"
+      },
+      {
+        "name": "o2CalibrationTable",
+        "axis": "o2Calibration_bins",
+        "value": "o2Calibration_values"
+      },
+      {
+        "name": "injectorAngleTable",
+        "axis": "configPage2.injAngRPM",
+        "value": "configPage2.injAng"
+      },
+      {
+        "name": "rollingCutTable",
+        "axis": "configPage15.rollingProtRPMDelta",
+        "value": "configPage15.rollingProtCutPercent"
+      },
+      {
+        "name": "idleTargetTable",
+        "axis": "configPage6.iacBins",
+        "value": "configPage6.iacCLValues"
+      }
+    ],
+    "notation": []
+  }
+}

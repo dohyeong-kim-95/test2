@@ -1,0 +1,20 @@
+{
+  "key": "0b4cdac",
+  "expect": "fail",
+  "spec": "C1, T3",
+  "why": "조회 코드가 없는 쌍을 빠뜨림",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "knockWindowStartTable",
+        "axis": "configPage10.knock_window_rpms",
+        "value": "configPage10.knock_window_angle"
+      }
+    ],
+    "wrong": [],
+    "notation": []
+  }
+}

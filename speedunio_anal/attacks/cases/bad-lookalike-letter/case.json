@@ -1,0 +1,28 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "notation": 0,
+  "spec": "C1",
+  "why": "모양만 같은 키릴 문자가 섞임",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개",
+      "틀린 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "taeTable",
+        "axis": "configPage4.taeBins",
+        "value": "configPage4.taeValues"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "tаeTable",
+        "axis": "configPage4.taeBins",
+        "value": "configPage4.taeValues"
+      }
+    ],
+    "notation": []
+  }
+}

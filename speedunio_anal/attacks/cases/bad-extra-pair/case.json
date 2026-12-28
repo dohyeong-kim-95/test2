@@ -1,0 +1,20 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "spec": "C1",
+  "why": "없는 쌍을 하나 더 적음",
+  "report": {
+    "reasons": [
+      "틀린 쌍 1개"
+    ],
+    "missing": [],
+    "wrong": [
+      {
+        "name": "fakeTable",
+        "axis": "configPage6.fanPWMBins",
+        "value": "configPage9.PWMFanDuty"
+      }
+    ],
+    "notation": []
+  }
+}

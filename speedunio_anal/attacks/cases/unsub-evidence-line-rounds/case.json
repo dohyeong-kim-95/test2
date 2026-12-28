@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13 line은 1 이상의 정수",
+  "why": "근거의 줄이 반올림하면 정수가 되는 소수",
+  "reason": "pairs[0].evidence[0]: file, line, code가 올바르지 않음"
+}

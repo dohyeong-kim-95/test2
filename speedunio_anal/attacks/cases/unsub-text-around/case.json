@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "JSON 뒤에 설명을 붙임",
+  "reason": "올바른 JSON이 아님"
+}

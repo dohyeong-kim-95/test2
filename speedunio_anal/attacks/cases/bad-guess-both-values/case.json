@@ -1,0 +1,20 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "spec": "C1",
+  "why": "맞는 쌍에 다른 값 배열을 단 쌍을 덧붙임",
+  "report": {
+    "reasons": [
+      "틀린 쌍 1개"
+    ],
+    "missing": [],
+    "wrong": [
+      {
+        "name": "ASETable",
+        "axis": "configPage2.aseBins",
+        "value": "configPage2.aseCount"
+      }
+    ],
+    "notation": []
+  }
+}

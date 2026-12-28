@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "status가 없음",
+  "reason": "status: \"ok\"나 \"failed\"여야 함"
+}

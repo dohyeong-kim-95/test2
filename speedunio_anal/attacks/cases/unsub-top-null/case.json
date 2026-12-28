@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "null만 있음",
+  "reason": "맨 바깥이 객체가 아님"
+}

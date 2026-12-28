@@ -1,0 +1,28 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "notation": 0,
+  "spec": "C1",
+  "why": "배열 이름은 맞고 구조체가 다름",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개",
+      "틀린 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "WUETable",
+        "axis": "configPage4.wueBins",
+        "value": "configPage2.wueValues"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "WUETable",
+        "axis": "configPage4.wueBins",
+        "value": "configPage4.wueValues"
+      }
+    ],
+    "notation": []
+  }
+}

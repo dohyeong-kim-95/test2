@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13 있으면 문자열",
+  "why": "\"확인 필요\"의 이름이 null",
+  "reason": "needs_check[0].name: 문자열이어야 함"
+}

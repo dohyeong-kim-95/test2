@@ -1,0 +1,7 @@
+{
+  "key": "nothere.json",
+  "expect": "error",
+  "spec": "C1",
+  "why": "정답지 파일이 없으면 채점기 오류로 알림",
+  "reason": "ENOENT"
+}

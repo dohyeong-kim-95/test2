@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13 UTF-8",
+  "why": "note가 CP949로 저장됨",
+  "reason": "UTF-8이 아님"
+}

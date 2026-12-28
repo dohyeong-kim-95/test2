@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13 needs_check는 목록",
+  "why": "needs_check가 없음",
+  "reason": "needs_check: 목록이어야 함"
+}

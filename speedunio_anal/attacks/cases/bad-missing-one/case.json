@@ -1,0 +1,20 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "spec": "C1",
+  "why": "쌍 하나가 빠짐",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "idleTargetTable",
+        "axis": "configPage6.iacBins",
+        "value": "configPage6.iacCLValues"
+      }
+    ],
+    "wrong": [],
+    "notation": []
+  }
+}

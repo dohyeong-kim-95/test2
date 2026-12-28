@@ -1,0 +1,38 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "notation": 0,
+  "spec": "C1",
+  "why": "축이 같은 두 표의 값을 서로 바꿈",
+  "report": {
+    "reasons": [
+      "빠진 쌍 2개",
+      "틀린 쌍 2개"
+    ],
+    "missing": [
+      {
+        "name": "ASETable",
+        "axis": "configPage2.aseBins",
+        "value": "configPage2.asePct"
+      },
+      {
+        "name": "ASECountTable",
+        "axis": "configPage2.aseBins",
+        "value": "configPage2.aseCount"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "ASETable",
+        "axis": "configPage2.aseBins",
+        "value": "configPage2.aseCount"
+      },
+      {
+        "name": "ASECountTable",
+        "axis": "configPage2.aseBins",
+        "value": "configPage2.asePct"
+      }
+    ],
+    "notation": []
+  }
+}

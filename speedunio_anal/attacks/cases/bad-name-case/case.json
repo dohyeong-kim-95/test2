@@ -1,0 +1,28 @@
+{
+  "key": "ae4587c",
+  "expect": "fail",
+  "notation": 0,
+  "spec": "C1",
+  "why": "표 이름의 대소문자가 다름. C/C++에서는 다른 이름",
+  "report": {
+    "reasons": [
+      "빠진 쌍 1개",
+      "틀린 쌍 1개"
+    ],
+    "missing": [
+      {
+        "name": "WUETable",
+        "axis": "configPage4.wueBins",
+        "value": "configPage2.wueValues"
+      }
+    ],
+    "wrong": [
+      {
+        "name": "wueTable",
+        "axis": "configPage4.wueBins",
+        "value": "configPage2.wueValues"
+      }
+    ],
+    "notation": []
+  }
+}

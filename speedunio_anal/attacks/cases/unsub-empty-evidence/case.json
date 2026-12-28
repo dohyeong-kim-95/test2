@@ -1,0 +1,7 @@
+{
+  "key": "ae4587c",
+  "expect": "unsubmitted",
+  "spec": "S13",
+  "why": "새 문법인데 근거 목록이 비어 있음",
+  "reason": "pairs[0].evidence: new_syntax가 true면 1개 이상 있어야 함"
+}
